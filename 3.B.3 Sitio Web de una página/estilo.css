@@ -1,0 +1,131 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    
+}
+
+header{
+    background-image: url(imagenes/header.jpg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 100px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    align-items: center;
+}
+
+#caja-central{
+    text-align: center;
+
+}
+
+header h1{
+    color: yellow;
+    text-shadow: 5px 4px 3px black;
+    font-size: 60px;
+    text-align: center;
+    text-decoration: underline;
+}
+
+header h2{
+    color: white;
+    text-shadow: 5px 2px 3px black;
+    text-align: center;
+    text-decoration: underline;
+}
+
+nav{
+    display: flex;
+    justify-content: space-around;
+    background-color:  blue;
+    padding: 15px;
+}
+
+nav a{
+    text-decoration: none;
+    color: white;
+    text-shadow: 1px 1px 2px black;
+}
+
+nav a:hover{
+    text-shadow: 1px 1px 5px lightblue;    
+}
+
+nav a:active{
+    color: red;
+    text-decoration: underline;
+}
+
+
+#section{
+    display: flex;
+    
+}
+
+section{
+    background-color: lightskyblue;
+}
+
+#Opiniones{
+    background-color: bisque;
+    text-align: center;
+}
+
+#Clientes{
+    background-color:white;
+    display: flex;
+    justify-content: space-around;
+}
+
+.Titulo{
+    text-align: center;
+    color: darkblue;
+    padding: 10px;
+}
+img{
+    width: 100%;
+    height: auto;
+}
+#Somos{
+    display: flex;
+}
+
+#Somos #izq{
+    width: 50%;
+    text-align: center;
+    padding: 10px;
+    
+}
+
+#Somos #der{
+    width: 50%;
+    text-align: center;
+    padding: 10px;
+    font-size: 25px;
+}
+
+#Somos #der h1{
+    font-size: 45px;
+    text-decoration: underline;
+    
+}
+
+.Cliente img{
+    width: 45%;
+    
+    
+}
+
+footer{
+    background-color: lightgrey;
+    display: flex;
+    padding: 25px;    
+    text-align: center;
+    justify-content: space-around;
+}
+
+
+
+
